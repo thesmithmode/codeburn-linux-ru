@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.asar
+*.deb
+*.zip
+*.tgz
+.env*
+*.log
