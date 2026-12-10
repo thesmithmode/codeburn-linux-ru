@@ -1,14 +1,14 @@
-# CodeBurn Desktop RU — русификация CodeBurn для Linux Mint
+# CodeBurn Linux RU — русификация CodeBurn для Linux Mint
 
-**Неофициальный русский язык для CodeBurn Desktop 0.9.28.** Переводит меню, настройки, графики, разделы статистики и основные подсказки для Codex и других инструментов. Некоторые подробные сообщения движка пока остаются на английском.
+**Только Linux.** Неофициальная русификация CodeBurn Desktop 0.9.28 для пакета `.deb` (amd64). Переводит меню, настройки, графики, разделы статистики и основные подсказки для Codex и других инструментов. Некоторые подробные сообщения движка пока остаются на английском.
 
-[Скачать русификатор](https://github.com/thesmithmode/codeburn-desktop-ru/releases/tag/v0.9.28-ru.1) · [Оригинальный CodeBurn](https://github.com/getagentseal/codeburn/releases/tag/desktop-v0.9.28) · [Сообщить о неточном переводе](https://github.com/thesmithmode/codeburn-desktop-ru/issues/new)
+[Скачать русификатор](https://github.com/thesmithmode/codeburn-linux-ru/releases/tag/v0.9.28-ru.1) · [Оригинальный CodeBurn](https://github.com/getagentseal/codeburn/releases/tag/desktop-v0.9.28) · [Сообщить о неточном переводе](https://github.com/thesmithmode/codeburn-linux-ru/issues/new)
 
 ## Установка русского языка
 
 Нужны официальный **CodeBurn Desktop 0.9.28** в формате **.deb для Linux amd64**, Python 3 и доступ к `sudo`. Проверено на Linux Mint с Cinnamon. AppImage, Flatpak, Windows, macOS и другие версии не поддерживаются.
 
-1. Скачайте и распакуйте архив исходников из [релиза русификатора](https://github.com/thesmithmode/codeburn-desktop-ru/releases/tag/v0.9.28-ru.1).
+1. Скачайте и распакуйте архив исходников из [релиза русификатора](https://github.com/thesmithmode/codeburn-linux-ru/releases/tag/v0.9.28-ru.1).
 2. В распакованной папке запустите:
 
    ```bash

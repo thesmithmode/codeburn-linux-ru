@@ -1,8 +1,8 @@
-# CodeBurn Desktop RU
+# CodeBurn Linux RU
 
 > Unofficial Russian localization (русификация, русский язык) for CodeBurn Desktop 0.9.28 on Linux Mint. Official Linux amd64 DEB only.
 
-- [Installation and compatibility](https://github.com/thesmithmode/codeburn-desktop-ru#установка-русского-языка): run bash install.sh --check, then bash install.sh.
-- [Pinned release](https://github.com/thesmithmode/codeburn-desktop-ru/releases/tag/v0.9.28-ru.1): source-only package, not an upstream release.
+- [Installation and compatibility](https://github.com/thesmithmode/codeburn-linux-ru#установка-русского-языка): run bash install.sh --check, then bash install.sh.
+- [Pinned release](https://github.com/thesmithmode/codeburn-linux-ru/releases/tag/v0.9.28-ru.1): source-only package, not an upstream release.
 - [Upstream CodeBurn Desktop](https://github.com/getagentseal/codeburn/releases/tag/desktop-v0.9.28): prerequisite official DEB.
-- [Removal and updates](https://github.com/thesmithmode/codeburn-desktop-ru#обновление-и-удаление): bash uninstall.sh. A separate copy remains on 0.9.28 until the translation is ported.
+- [Removal and updates](https://github.com/thesmithmode/codeburn-linux-ru#обновление-и-удаление): bash uninstall.sh. A separate copy remains on 0.9.28 until the translation is ported.
