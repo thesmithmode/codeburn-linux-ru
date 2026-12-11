@@ -100,12 +100,19 @@ replace('{value:"fr",label:"Français"}','{value:"ru",label:"Русский"},{v
 replace('text:_.title,trailing:K(_.savingsUSD)','text:cbRuFindingTitle(_.title),trailing:K(_.savingsUSD)')
 replace('className:"opt-finding-title",children:f.title','className:"opt-finding-title",children:cbRuFindingTitle(f.title)')
 replace('className:"opt-finding-title",children:i.title','className:"opt-finding-title",children:cbRuFindingTitle(i.title)')
+replace('className:"opt-explanation",children:f.explanation','className:"opt-explanation",children:cbRuExplanation(f.explanation)')
+replace('children:f.fix.label','children:cbRuFixLabel(f.fix.label)')
+replace('return t.type==="file-content"?t.content:t.text}', 'return t.type==="file-content"?t.content:cbRuFixText(t)}')
+replace('u("spend.optimize.findingDetailsAria",{title:f.title})','u("spend.optimize.findingDetailsAria",{title:cbRuFindingTitle(f.title)})')
 replace('tokens:Ce(f.tokensSaved),basis:f.basis','tokens:Ce(f.tokensSaved),basis:cbRuReportLabel(f.basis)')
 replace('className:"quota-window-labels",children:[n.jsx("span",{children:t.label})','className:"quota-window-labels",children:[n.jsx("span",{children:cbRuReportLabel(t.label)})')
 replace('n.jsx(Ye,{title:qR(w,','n.jsx(Ye,{className:"cb-ru-opt-panel",title:qR(w,')
 replace('N2(D,".col",[i]);const L=C=>','N2(D,".col",[i]);N.useEffect(()=>{const clear=()=>M(null);window.addEventListener("scroll",clear,true);return()=>window.removeEventListener("scroll",clear,true)},[]);const L=C=>')
 assert s.count('b.current.label')==2
 s=s.replace('b.current.label','cbRuPeriod(b.current.label)')
+# These formatters return UI strings only. Keep upstream rounding and other locales.
+for name in ("Vf", "yt", "A1"):
+    replace(f"function {name}(t){{", f"function {name}(t){{return cbRuDuration(cbOrig{name}(t))}}function cbOrig{name}(t){{")
 helpers=(ROOT / 'display-ru.js').read_text().replace('__CB_RU_FINDINGS__',json.dumps(FINDING_TITLES,ensure_ascii=False))
 patch=(helpers+'\n'+s).encode()
 

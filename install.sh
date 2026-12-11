@@ -28,7 +28,7 @@ fi
 temp=$(mktemp -d)
 trap 'rm -rf -- "$temp"' EXIT
 python3 "$root/build.py" --output "$temp/app.asar"
-printf '%s  %s\n' '1f9464f8866f265c8b5edcec69ba884fd7f0339e583d944611a222cf7fc83995' "$temp/app.asar" |
+printf '%s  %s\n' '09e31bb4c4e58f9788c114f7136a7ceaf1294403dada40f25cb8046c93bc8698' "$temp/app.asar" |
     sha256sum --check --status
 if $check; then
     printf 'Проверка пройдена. Ничего не установлено.\n'

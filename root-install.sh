@@ -7,7 +7,7 @@ profile=/etc/apparmor.d/codeburn-desktop-ru
 marker=.codeburn-ru-managed
 signature='codeburn-desktop-ru/v1'
 app_version=0.9.28
-translated_asar_sha=1f9464f8866f265c8b5edcec69ba884fd7f0339e583d944611a222cf7fc83995
+translated_asar_sha=09e31bb4c4e58f9788c114f7136a7ceaf1294403dada40f25cb8046c93bc8698
 official_asar_sha=66c2806e149df616923e620b81f357ddf38fe8d6d33fee29aa68f7833a454f47
 
 die() { printf '%s\n' "$*" >&2; exit 1; }
